@@ -1,0 +1,35 @@
+RESUME C — Ananya Iyer (Sample, fictional data, for testing only)
+ananya.iyer.sample@example.com | +91-90000-33333
+
+SUMMARY
+Aspiring NLP engineer passionate about building language-understanding
+systems.
+
+EDUCATION
+B.Tech Artificial Intelligence & Data Science, Sample Institute of
+Technology, 2022-2026
+
+SKILLS
+Python, NLP, Transformers, Hugging Face, BERT, spaCy, NLTK, Text
+Classification, Sentiment Analysis, Named Entity Recognition, LangChain,
+Machine Learning, Git
+
+PROJECTS
+1. Customer Review Sentiment Classifier — Fine-tuned a BERT model using
+   Hugging Face Transformers to classify 10,000+ product reviews as
+   positive, negative, or neutral with 91% accuracy.
+2. Resume Skill Extractor — Built an NLP pipeline using spaCy for named
+   entity recognition to extract skills and job titles from resume text.
+3. Chatbot for FAQ Support — Built a retrieval-based chatbot using
+   LangChain and sentence embeddings to answer common student FAQs.
+
+EXPERIENCE
+NLP Research Intern, Sample Language Labs (2 months)
+Worked on text classification and sentiment analysis for a Hugging Face
+based support-ticket triage system.
+
+CERTIFICATIONS
+Coursera — Natural Language Processing Specialization
+
+ACHIEVEMENTS
+Published a mini-project report on transformer-based text classification.

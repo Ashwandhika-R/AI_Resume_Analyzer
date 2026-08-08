@@ -1,0 +1,99 @@
+skill,category,aliases
+Python,Programming,py
+Java,Programming,
+C++,Programming,cpp
+C,Programming,
+C#,Programming,csharp
+JavaScript,Programming,js
+TypeScript,Programming,ts
+Go,Programming,golang
+R,Programming,
+PHP,Programming,
+Kotlin,Programming,
+Swift,Programming,
+Ruby,Programming,
+MATLAB,Programming,
+Pandas,Data,
+NumPy,Data,
+SQL,Data,structured query language
+MySQL,Data,
+PostgreSQL,Data,postgres
+MongoDB,Data,mongo
+Excel,Data,ms excel
+Power BI,Data,powerbi
+Tableau,Data,
+Data Visualization,Data,
+Data Cleaning,Data,
+Data Wrangling,Data,
+ETL,Data,
+Apache Spark,Data,spark
+Hadoop,Data,
+Machine Learning,Machine Learning,ml
+Scikit-learn,Machine Learning,sklearn
+Regression,Machine Learning,
+Classification,Machine Learning,
+Clustering,Machine Learning,
+Random Forest,Machine Learning,
+XGBoost,Machine Learning,xgb
+AdaBoost,Machine Learning,
+Gradient Boosting,Machine Learning,
+Feature Engineering,Machine Learning,
+Model Evaluation,Machine Learning,
+Hyperparameter Tuning,Machine Learning,
+Time Series Analysis,Machine Learning,
+Deep Learning,Deep Learning,dl
+TensorFlow,Deep Learning,tf
+PyTorch,Deep Learning,
+Keras,Deep Learning,
+CNN,Deep Learning,convolutional neural network
+RNN,Deep Learning,recurrent neural network
+LSTM,Deep Learning,
+Neural Networks,Deep Learning,
+Transfer Learning,Deep Learning,
+NLP,NLP,natural language processing
+Transformers,NLP,
+BERT,NLP,
+Hugging Face,NLP,huggingface
+spaCy,NLP,spacy
+NLTK,NLP,
+Text Classification,NLP,
+Sentiment Analysis,NLP,
+Named Entity Recognition,NLP,ner
+LangChain,NLP,
+LLM,NLP,large language model
+RAG,NLP,retrieval augmented generation
+OpenCV,Computer Vision,cv2
+YOLO,Computer Vision,
+Image Processing,Computer Vision,
+Object Detection,Computer Vision,
+Image Segmentation,Computer Vision,
+OCR,Computer Vision,optical character recognition
+AWS,Cloud & Deployment,amazon web services
+Azure,Cloud & Deployment,
+GCP,Cloud & Deployment,google cloud platform
+Docker,Cloud & Deployment,
+Kubernetes,Cloud & Deployment,k8s
+FastAPI,Cloud & Deployment,
+Flask,Cloud & Deployment,
+Streamlit,Cloud & Deployment,
+CI/CD,Cloud & Deployment,
+MLflow,Cloud & Deployment,
+Heroku,Cloud & Deployment,
+Serverless,Cloud & Deployment,
+Git,Tools,
+GitHub,Tools,
+Jupyter,Tools,jupyter notebook
+VS Code,Tools,visual studio code
+Linux,Tools,
+Postman,Tools,
+Jira,Tools,
+Agile,Tools,
+Scrum,Tools,
+REST API,Tools,restful api
+Node.js,Tools,nodejs
+React,Tools,react.js
+Communication Skills,Soft Skills,
+Teamwork,Soft Skills,
+Problem Solving,Soft Skills,
+Leadership,Soft Skills,
+Project Management,Soft Skills,

@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+reports/*.html
+sample_resumes/*.pdf
+sample_resumes/*.docx
+.DS_Store
+

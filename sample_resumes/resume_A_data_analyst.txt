@@ -1,0 +1,32 @@
+RESUME A — Priya Nair (Sample, fictional data, for testing only)
+priya.nair.sample@example.com | +91-90000-11111
+
+SUMMARY
+Detail-oriented final-year student with a strong interest in data analytics
+and business intelligence.
+
+EDUCATION
+B.Tech Information Technology, Sample Institute of Technology, 2022-2026
+
+SKILLS
+Python, SQL, Excel, Pandas, Power BI, Tableau, Data Visualization,
+Data Cleaning, Statistics, Git, Jupyter, Communication Skills
+
+PROJECTS
+1. Retail Sales Dashboard — Built an interactive Power BI dashboard on two
+   years of retail transaction data to track revenue trends by region.
+2. Customer Churn Analysis — Used SQL and Pandas to identify key churn
+   drivers from a 20,000-row customer dataset and presented findings in
+   Tableau.
+3. Survey Data Cleaning Pipeline — Automated cleaning of messy survey
+   responses using Python and Excel macros, reducing manual effort by 60%.
+
+EXPERIENCE
+Data Analytics Intern, Sample Retail Pvt Ltd (2 months)
+Prepared weekly sales reports and dashboards for the regional manager.
+
+CERTIFICATIONS
+Coursera — Google Data Analytics Professional Certificate
+
+ACHIEVEMENTS
+Best Poster Award, Sample College Data Fair 2025.

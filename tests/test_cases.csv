@@ -1,0 +1,11 @@
+test_id,test_description,input,expected_behavior
+TC01,PDF upload,"Upload a well-formatted text-based PDF resume","Text is extracted successfully; skills, health score, and role matches are displayed."
+TC02,DOCX upload,"Upload a .docx resume with paragraphs and a skills table","Text extracted from both paragraphs and tables; analysis completes without error."
+TC03,Empty file,"Upload a 0-byte file","App shows a friendly error: 'The uploaded file is empty.' No crash."
+TC04,Invalid file type,"Upload a .jpg or .exe file","App shows: 'Unsupported file type. Please upload a PDF, DOCX, or TXT resume.'"
+TC05,Data Analyst resume,"Upload a resume strong in SQL, Excel, Power BI, Pandas","Top role recommendation is Data Analyst or Business Intelligence Analyst with high match %."
+TC06,ML Engineer resume,"Upload a resume strong in Python, Scikit-learn, Feature Engineering","Top role recommendation is Machine Learning Engineer or Data Scientist."
+TC07,NLP resume,"Upload a resume strong in NLP, Transformers, Hugging Face","Top role recommendation is NLP Engineer with matching skills listed correctly."
+TC08,Resume with missing skills,"Upload a resume with only 2-3 basic skills","Overall match scores are low across all roles; Missing Skills lists are long; roadmap has multiple weeks."
+TC09,Custom job description,"Paste a job description mentioning Docker, Kubernetes, MLOps","Job Description Match page shows correct skill overlap and missing skills for those exact terms."
+TC10,Demo mode,"Click 'Try Demo Resume' without uploading anything","Demo resume loads, is clearly labeled as fictional/sample data, and all pages populate correctly."

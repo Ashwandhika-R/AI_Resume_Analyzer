@@ -1,0 +1,36 @@
+RESUME B — Rohan Verma (Sample, fictional data, for testing only)
+rohan.verma.sample@example.com | +91-90000-22222
+
+SUMMARY
+Machine learning enthusiast with hands-on experience building and
+deploying predictive models.
+
+EDUCATION
+B.Tech Computer Science, Sample Institute of Technology, 2022-2026
+
+SKILLS
+Python, Machine Learning, Scikit-learn, Feature Engineering, Pandas,
+NumPy, Random Forest, XGBoost, Model Evaluation, Docker, FastAPI, Git,
+Flask, Linux
+
+PROJECTS
+1. Loan Default Predictor — Built a classification model using Scikit-learn
+   and XGBoost to predict loan defaults, achieving 89% accuracy, and
+   deployed it behind a FastAPI endpoint.
+2. House Price Estimator — Engineered features from a real-estate dataset
+   and trained a Random Forest regressor, then containerized the app with
+   Docker for local deployment.
+3. Model Monitoring Dashboard — Built a lightweight Flask dashboard to
+   track model prediction drift over time.
+
+EXPERIENCE
+Machine Learning Intern, Sample AI Labs (3 months)
+Assisted in feature engineering and model evaluation for a fraud
+detection pipeline, using Scikit-learn and Pandas.
+
+CERTIFICATIONS
+NPTEL — Machine Learning
+Coursera — Deep Learning Specialization (in progress)
+
+ACHIEVEMENTS
+2nd place, Sample University ML Hackathon 2025.

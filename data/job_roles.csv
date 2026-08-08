@@ -1,0 +1,11 @@
+job_role,description,required_skills,preferred_skills,category
+Data Analyst,"Analyzes datasets to find trends and support business decisions using dashboards and reports.","Python;SQL;Excel;Pandas;Data Visualization","Power BI;Tableau;Statistics",Analytics
+Data Scientist,"Builds predictive models and derives insights from structured and unstructured data.","Python;Machine Learning;Pandas;NumPy;SQL;Statistics","Deep Learning;NLP;Data Visualization",Data Science
+Machine Learning Engineer,"Designs, trains, and deploys machine learning models into production systems.","Python;Machine Learning;Scikit-learn;Feature Engineering;Model Evaluation","FastAPI;Docker;MLflow;Cloud & Deployment",Machine Learning
+AI Engineer,"Builds end-to-end AI systems combining deep learning, LLMs, and deployment pipelines.","Python;Deep Learning;LLM;TensorFlow;PyTorch","RAG;LangChain;Docker;FastAPI",Artificial Intelligence
+NLP Engineer,"Specializes in building systems that understand and generate human language.","Python;NLP;Transformers;NLTK;Text Classification","BERT;Hugging Face;spaCy;LangChain",NLP
+Computer Vision Engineer,"Builds systems that interpret and process visual information from images and video.","Python;OpenCV;CNN;Image Processing;Object Detection","YOLO;Deep Learning;TensorFlow;PyTorch",Computer Vision
+Python Developer,"Develops backend applications, APIs, and automation scripts using Python.","Python;REST API;Git;Flask","FastAPI;Docker;SQL;Linux",Software Development
+Business Intelligence Analyst,"Turns raw business data into dashboards and actionable reporting for stakeholders.","SQL;Excel;Power BI;Data Visualization;Data Cleaning","Tableau;Python;Statistics",Analytics
+Data Engineer,"Builds and maintains data pipelines, warehouses, and ETL processes at scale.","Python;SQL;ETL;Apache Spark;Data Wrangling","Hadoop;AWS;Docker;Airflow",Data Engineering
+MLOps Engineer,"Manages the deployment, monitoring, and lifecycle of machine learning models in production.","Python;Docker;Kubernetes;MLflow;CI/CD","AWS;Azure;GCP;Machine Learning",MLOps
