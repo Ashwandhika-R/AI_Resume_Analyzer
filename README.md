@@ -166,7 +166,7 @@ See `tests/test_cases.csv` for 10 documented test cases covering PDF/DOCX upload
 
 ## Author
 
-*(add your name, college, and course details here)*
+Ashwandhika R 
 
 ## License
 
